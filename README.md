@@ -1,5 +1,5 @@
 <div align="center">
-  <p><i>Automatically updated activity report for <b>November 2026</b></i></p>
+  <p><i>Automatically updated activity report for <b>December 2026</b></i></p>
 </div>
 
 ---
@@ -10,7 +10,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/JavaScript-42.1%25-F7DF1E?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/CSS-20.8%25-1572B6?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Shell-19.8%25-89E051?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/HTML-9.5%25-E34F26?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Rust-5.1%25-DEA584?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Python-2.6%25-3776AB?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>
+<img src="https://img.shields.io/badge/JavaScript-40.9%25-F7DF1E?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/CSS-24.5%25-1572B6?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Rust-18.8%25-DEA584?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/Shell-14.3%25-89E051?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/HTML-1.5%25-E34F26?style=plastic&logoColor=white" style="height: 20px !important; width: auto !important; margin-bottom: 4px;"/>
 
 </div>
 
